@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Web Portofolio Hafirah</title>
+  <meta name="description" content="Web Portofolio Hafirah — Mahasiswi Sistem Informasi dengan ketertarikan pada teknologi, pengembangan perangkat lunak, analisis data, UI/UX design, ilustrasi digital, dan konten kreatif.">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Fraunces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Grid & Ambient Glows -->
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+  <div class="ambient-glow glow-lavender" aria-hidden="true"></div>
+  <div class="ambient-glow glow-sage" aria-hidden="true"></div>
+  <div class="ambient-glow glow-blue" aria-hidden="true"></div>
+
+  <!-- ============ 1. DYNAMIC ISLAND GLASS NAVIGATION ============ -->
+  <header class="island-dock">
+    <nav id="dynamicIsland" class="dynamic-island" aria-label="Navigasi Utama">
+      <div class="island-bar">
+        <a href="#home" class="island-brand">
+          <span class="brand-dot"></span>
+          <span>hafirah<span class="text-lavender">.portofolio</span></span>
+        </a>
+
+        <ul class="island-links d-none d-md-flex" id="desktopNavLinks">
+          <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+          <li><a href="#home" class="nav-link-item active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link-item" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link-item" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link-item" data-section="projects">Projects</a></li>
+          <li><a href="#guestbook" class="nav-link-item" data-section="guestbook">Guestbook</a></li>
+        </ul>
+
+        <div class="island-actions">
+          <span class="island-status d-md-none" id="mobileActiveLabel">Home</span>
+          <button id="islandToggle" class="island-toggle-btn d-md-none" aria-label="Buka menu navigasi" aria-expanded="false">
+            <i class="bi bi-grid-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="island-drawer d-md-none" id="islandDrawer">
+        <div class="island-drawer-inner">
+          <a href="#home" class="mobile-nav-link active" data-section="home"><i class="bi bi-house-door"></i> Home</a>
+          <a href="#about" class="mobile-nav-link" data-section="about"><i class="bi bi-person-badge"></i> About</a>
+          <a href="#skills" class="mobile-nav-link" data-section="skills"><i class="bi bi-stars"></i> Skills</a>
+          <a href="#projects" class="mobile-nav-link" data-section="projects"><i class="bi bi-folder2-open"></i> Projects</a>
+          <a href="#guestbook" class="mobile-nav-link" data-section="guestbook"><i class="bi bi-chat-heart"></i> Guestbook</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ 2. HERO SECTION ============ -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 order-2 order-lg-1 reveal">
+            <div class="atelier-badge">
+              <span class="pulse-dot"></span>
+              <span>Currently Exploring Digital Creativity</span>
+            </div>
+
+            <h1 class="hero-title mt-4">
+              Halo, saya <span class="editorial-italic">Hafirah</span><span class="text-lavender">.</span>
+            </h1>
+
+            <p class="hero-subtitle mt-3">
+              Information Systems Student <span class="divider-slash">/</span> Creative Digital Enthusiast
+            </p>
+
+            <p class="hero-desc mt-4">
+              Merancang pengalaman digital yang memadukan logika sistem informasi, pengembangan aplikasi, eksplorasi data, serta sentuhan desain antarmuka dan ilustrasi yang hidup.
+            </p>
+
+            <div class="hero-cta-group mt-4 pt-2">
+              <a href="#projects" class="btn-atelier btn-atelier-primary">
+                <span>Explore My Work</span>
+                <i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="cv-hafirah.pdf" download="CV-Hafirah.pdf" class="btn-atelier btn-atelier-secondary" id="downloadCvBtn">
+                <i class="bi bi-file-earmark-arrow-down"></i>
+                <span>Download CV</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2 d-flex justify-content-center reveal">
+            <div class="artistic-frame-wrapper">
+              <div class="rotating-orbit-ring" aria-hidden="true"></div>
+              <div class="dashed-geo-ring" aria-hidden="true"></div>
+
+              <div class="organic-photo-frame">
+                <!-- Letakkan file profile.jpg sejajar dengan index.html -->
+                <img
+                  src="profile.jpg"
+                  alt="Foto Profil Hafirah"
+                  class="profile-photo"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                >
+                <div class="profile-placeholder" style="display: none;">
+                  <svg viewBox="0 0 240 260" width="100%" height="100%" role="img" aria-label="Ilustrasi Placeholder Hafirah">
+                    <defs>
+                      <linearGradient id="portofolioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#9879BC"/>
+                        <stop offset="55%" stop-color="#A9C7E8"/>
+                        <stop offset="100%" stop-color="#A8C9AE"/>
+                      </linearGradient>
+                    </defs>
+                    <rect width="240" height="260" fill="url(#portofolioGrad)"/>
+                    <circle cx="120" cy="96" r="42" fill="#FAF9FC" opacity="0.92"/>
+                    <path d="M42 260c0-54 35-84 78-84s78 30 78 84z" fill="#FAF9FC" opacity="0.92"/>
+                  </svg>
+                  <span class="placeholder-hint">Ganti: profile.jpg</span>
+                </div>
+              </div>
+
+              <div class="floating-badge badge-top-left" aria-hidden="true">
+                <i class="bi bi-code-slash"></i>
+                <span>Code &amp; Logic</span>
+              </div>
+              <div class="floating-badge badge-mid-right" aria-hidden="true">
+                <i class="bi bi-palette2"></i>
+                <span>UI/UX &amp; Art</span>
+              </div>
+              <div class="floating-badge badge-bottom-left" aria-hidden="true">
+                <i class="bi bi-bar-chart-line"></i>
+                <span>Data Insight</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Marquee -->
+    <div class="editorial-marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack"></div>
+    </div>
+
+    <!-- ============ 3. ABOUT ME & 3D FLIP STUDENT ID ============ -->
+    <section id="about" class="atelier-section section-tint-sage">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 — About Me</span>
+          <h2 class="section-title">Menjembatani <span class="editorial-italic">sistem</span> dan <span class="editorial-italic">estetika</span>.</h2>
+        </div>
+
+        <div class="row align-items-center gy-5 mt-2">
+          <div class="col-lg-7 reveal">
+            <div class="about-editorial-card">
+              <p class="lead-text">
+                Halo! Saya <strong>Hafirah Nur Ramadhani</strong>, seorang mahasiswi <strong>S1 Sistem Informasi</strong> yang senang mengeksplorasi titik temu antara teknologi dan kreativitas visual.
+              </p>
+              <p class="body-text mt-3">
+                Bagi saya, membangun produk digital bukan sekadar menulis baris kode atau mengolah kumpulan data, melainkan merancang solusi yang terasa intuitif, ramah bagi pengguna, dan memiliki karakter visual yang bermakna.
+              </p>
+              <p class="body-text mt-3">
+                Di keseharian, saya antusias mendalami <strong>Software Development</strong>, <strong>Data Analysis</strong>, dan <strong>UI/UX Design</strong>, sembari menyalurkan sisi artistik melalui <strong>Digital Art</strong> serta pembuatan <strong>Creative Content</strong>.
+              </p>
+
+              <div class="interest-pills mt-4">
+                <span class="pill-tag pill-lavender"><i class="bi bi-terminal"></i> Software Development</span>
+                <span class="pill-tag pill-blue"><i class="bi bi-pie-chart"></i> Data Analysis</span>
+                <span class="pill-tag pill-sage"><i class="bi bi-vector-pen"></i> UI/UX Design</span>
+                <span class="pill-tag pill-lavender"><i class="bi bi-brush"></i> Digital Art</span>
+                <span class="pill-tag pill-blue"><i class="bi bi-film"></i> Creative Content</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 d-flex flex-column align-items-center reveal">
+            <div class="id-card-scene" id="studentIdCard" tabindex="0" role="button" aria-label="Kartu Identitas Digital Hafirah. Klik atau arahkan kursor untuk membalik kartu.">
+              <div class="id-card-inner">
+                <div class="id-card-face id-card-front">
+                  <div class="id-card-header">
+                    <span class="id-chip">DIGITAL PORTFOLIO PASS</span>
+                    <i class="bi bi-qr-code-scan id-qr"></i>
+                  </div>
+
+                  <div class="id-card-body">
+                    <div class="id-avatar-box">
+                      <img
+                        src="profile.jpg"
+                        alt="Avatar Hafirah"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                      >
+                      <div class="id-avatar-fallback" style="display:none;">H</div>
+                    </div>
+                    <div class="id-info">
+                      <span class="id-role-label">CREATOR &amp; DEVELOPER</span>
+                      <h3 class="id-name">Hafirah NR</h3>
+                      <p class="id-major">Information Systems Student</p>
+                    </div>
+                  </div>
+
+                  <div class="id-card-footer">
+                    <div class="id-barcode" aria-hidden="true"></div>
+                    <span class="id-flip-hint"><i class="bi bi-arrow-repeat"></i> Hover / Tap untuk membalik</span>
+                  </div>
+                </div>
+
+                <div class="id-card-face id-card-back">
+                  <div class="id-back-top">
+                    <span class="id-chip-dark">PROFILE SUMMARY</span>
+                    <i class="bi bi-stars"></i>
+                  </div>
+
+                  <p class="id-back-bio">
+                    Mahasiswi S1 Sistem Informasi yang fokus menggabungkan analisis sistem, desain antarmuka, dan eksplorasi kreatif digital.
+                  </p>
+
+                  <div class="id-back-grid">
+                    <div>
+                      <span class="id-back-label">Bidang Minat</span>
+                      <p class="id-back-val">Software Dev, Data Analysis, UI/UX, Digital Art</p>
+                    </div>
+                    <div>
+                      <span class="id-back-label">Sedang Dipelajari</span>
+                      <p class="id-back-val">Flutter, Data Mining, UI/UX &amp; Visual Design</p>
+                    </div>
+                  </div>
+
+                  <div class="id-card-footer-back">
+                    <span>web-portofolio-hafirah</span>
+                    <span><i class="bi bi-arrow-repeat"></i> Kembali</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. SKILLS — FROSTED GLASS CONSTELLATION & PEEK-A-BOO DOCK ============ -->
+    <section id="skills" class="atelier-section section-tint-blue">
+      <div class="container">
+        <div class="section-header text-center mx-auto reveal">
+          <span class="section-eyebrow">02 — Capabilities &amp; Tools</span>
+          <h2 class="section-title">Ekosistem <span class="editorial-italic">Keahlian</span> &amp; Perangkat.</h2>
+          <p class="section-desc mx-auto mt-2">
+            Sentuh atau klik kapsul kaca di bawah maupun titik orbit untuk membuka detail keahlian.
+          </p>
+        </div>
+
+        <!-- Stage Utama: Orbit Kaca + Frosted Glass Dock yang Tersembunyi -->
+        <div class="glass-skills-stage mx-auto mt-4 reveal">
+          <!-- Cahaya Aurora di balik kaca -->
+          <div class="glass-aurora-blob blob-1" aria-hidden="true"></div>
+          <div class="glass-aurora-blob blob-2" aria-hidden="true"></div>
+
+          <!-- Orbit Constellation -->
+          <div class="skill-orbit-stage" id="skillOrbitStage">
+            <div class="orbit-ring-outer"></div>
+            <div class="orbit-ring-inner"></div>
+            <div class="orbit-core glass-core" id="orbitCoreDisplay">
+              <i class="bi bi-stars" id="orbitCoreIcon"></i>
+              <span class="orbit-core-cat" id="orbitCoreCat">PORTOFOLIO HAFIRAH</span>
+              <strong class="orbit-core-title" id="orbitCoreTitle">Pilih Kategori</strong>
+              <span class="orbit-core-level" id="orbitCoreLevel">4 Bidang Keahlian</span>
+            </div>
+            <div id="orbitNodesContainer"></div>
+          </div>
+
+          <!-- Frosted Glass Pill Bar (Selalu ringkas) -->
+          <div class="glass-dock-bar mt-4" id="skillCategoryFilters" role="tablist" aria-label="Kategori Keahlian">
+            <button type="button" class="glass-pill-tab" data-category="dev">
+              <span class="pill-glow-dot" style="--dot-color:#9879BC"></span>
+              <span>Programming &amp; Dev</span>
+            </button>
+            <button type="button" class="glass-pill-tab" data-category="design">
+              <span class="pill-glow-dot" style="--dot-color:#74ad80"></span>
+              <span>UI/UX &amp; Design</span>
+            </button>
+            <button type="button" class="glass-pill-tab" data-category="data">
+              <span class="pill-glow-dot" style="--dot-color:#689fd6"></span>
+              <span>Data &amp; Productivity</span>
+            </button>
+            <button type="button" class="glass-pill-tab" data-category="creative">
+              <span class="pill-glow-dot" style="--dot-color:#b287db"></span>
+              <span>Creative Content</span>
+            </button>
+          </div>
+
+          <!-- Panel Kaca Tersembunyi (Muncul halus saat diklik) -->
+          <div class="frosted-drawer-shell" id="skillDrawerWrapper">
+            <div class="frosted-drawer-clip">
+              <div class="frosted-glass-panel" id="skillDrawerCard">
+                <div class="frosted-panel-header">
+                  <div class="d-flex align-items-center gap-2">
+                    <span class="cluster-dot" id="drawerCatDot"></span>
+                    <h3 class="frosted-panel-title mb-0" id="drawerCatTitle">Kategori</h3>
+                  </div>
+                  <button type="button" class="glass-close-btn" id="closeSkillDrawerBtn" aria-label="Sembunyikan">
+                    <i class="bi bi-chevron-up"></i>
+                  </button>
+                </div>
+                <div class="frosted-chips-grid" id="drawerSkillsList"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. PROJECTS — EDITORIAL BENTO GALLERY & FOLDERS ============ -->
+    <section id="projects" class="atelier-section">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 reveal">
+          <div>
+            <span class="section-eyebrow">03 — Selected Works</span>
+            <h2 class="section-title">Editorial <span class="editorial-italic">Project</span> Gallery.</h2>
+          </div>
+          <p class="section-desc mb-0" style="max-width: 440px;">
+            Klik kartu proyek atau gunakan tombol <strong>GitHub</strong>, <strong>Figma</strong>, maupun <strong>Canva</strong> yang tersedia pada masing-masing proyek.
+          </p>
+        </div>
+
+        <div class="bento-projects-grid mt-5" id="projectsBentoGrid"></div>
+
+        <!-- Folder Proyek Interaktif (Tambah & Hapus Proyek / File) -->
+        <div class="folders-showcase mt-5 pt-5 reveal">
+          <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+            <div>
+              <span class="section-eyebrow">03B — Project Folders &amp; Workspace</span>
+              <h3 class="subsection-title">Arsip Folder <span class="editorial-italic">Proyek</span>.</h3>
+            </div>
+            <p class="muted-small mb-0">
+              Buka folder untuk menambahkan proyek baru, mengunggah file/folder referensi, atau menghapus item lama.
+            </p>
+          </div>
+
+          <div class="row g-4" id="projectFoldersGrid">
+            <div class="col-md-4">
+              <div class="atelier-folder" tabindex="0" role="button" data-folder-key="dev-projects" data-folder-title="Software & Web Projects" aria-label="Buka folder Software & Web Projects">
+                <div class="folder-visual folder-lavender">
+                  <div class="folder-tab"></div>
+                  <div class="folder-papers">
+                    <span class="paper-sheet"></span>
+                    <span class="paper-sheet"></span>
+                  </div>
+                  <div class="folder-front">
+                    <i class="bi bi-code-square folder-icon"></i>
+                    <span class="folder-count-badge" data-count-for="dev-projects">0 item</span>
+                  </div>
+                </div>
+                <div class="folder-meta mt-3">
+                  <h4>Software &amp; Web</h4>
+                  <p>Kelola daftar proyek aplikasi, web, &amp; lampiran</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="atelier-folder" tabindex="0" role="button" data-folder-key="data-projects" data-folder-title="Data & Research Archive" aria-label="Buka folder Data & Research Archive">
+                <div class="folder-visual folder-blue">
+                  <div class="folder-tab"></div>
+                  <div class="folder-papers">
+                    <span class="paper-sheet"></span>
+                    <span class="paper-sheet"></span>
+                  </div>
+                  <div class="folder-front">
+                    <i class="bi bi-graph-up-arrow folder-icon"></i>
+                    <span class="folder-count-badge" data-count-for="data-projects">0 item</span>
+                  </div>
+                </div>
+                <div class="folder-meta mt-3">
+                  <h4>Data &amp; Research</h4>
+                  <p>Eksplorasi dataset, notebook, &amp; laporan analisis</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="atelier-folder" tabindex="0" role="button" data-folder-key="creative-projects" data-folder-title="UI/UX & Illustration Studio" aria-label="Buka folder UI/UX & Illustration Studio">
+                <div class="folder-visual folder-sage">
+                  <div class="folder-tab"></div>
+                  <div class="folder-papers">
+                    <span class="paper-sheet"></span>
+                    <span class="paper-sheet"></span>
+                  </div>
+                  <div class="folder-front">
+                    <i class="bi bi-palette folder-icon"></i>
+                    <span class="folder-count-badge" data-count-for="creative-projects">0 item</span>
+                  </div>
+                </div>
+                <div class="folder-meta mt-3">
+                  <h4>UI/UX &amp; Illustration</h4>
+                  <p>Karya visual, desain antarmuka, &amp; konten kreatif</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. GUESTBOOK — PUBLIC COMMENT SECTION (FIREBASE FIRESTORE) ============ -->
+    <section id="guestbook" class="atelier-section section-tint-lavender">
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-lg-5 reveal">
+            <span class="section-eyebrow">04 — Visitor Wall</span>
+            <h2 class="section-title">Public <span class="editorial-italic">Guestbook</span>.</h2>
+            <p class="guestbook-prompt mt-3">
+              "Have something to say? Leave a little note on my guestbook!"
+            </p>
+
+            <form id="guestbookForm" class="guestbook-form-card mt-4" novalidate>
+              <div class="mb-3">
+                <label class="form-label-custom">Pilih Warna Kartu</label>
+                <div class="note-color-picker" id="noteColorPicker" role="radiogroup" aria-label="Pilih warna sticky note">
+                  <button type="button" class="color-swatch active" data-color="lavender" style="--swatch:#9879BC" aria-label="Lavender"></button>
+                  <button type="button" class="color-swatch" data-color="sage" style="--swatch:#A8C9AE" aria-label="Sage Green"></button>
+                  <button type="button" class="color-swatch" data-color="blue" style="--swatch:#A9C7E8" aria-label="Soft Blue"></button>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="visitorName" class="form-label-custom">Nama Pengunjung</label>
+                <input type="text" id="visitorName" class="atelier-input" maxlength="40" placeholder="Tulis namamu..." required>
+                <small class="error-text" id="nameError"></small>
+              </div>
+
+              <div class="mb-3">
+                <label for="visitorComment" class="form-label-custom">Pesan / Komentar</label>
+                <textarea id="visitorComment" class="atelier-input" rows="3" maxlength="260" placeholder="Tinggalkan sapaan, kesan, atau masukan..." required></textarea>
+                <small class="error-text" id="commentError"></small>
+              </div>
+
+              <button type="submit" class="btn-atelier btn-atelier-primary w-100 justify-content-center">
+                <span>Post Comment</span>
+                <i class="bi bi-send-fill"></i>
+              </button>
+
+              <p class="storage-disclaimer mt-3 mb-0" id="storageModeNote">
+                <i class="bi bi-cloud-check"></i>
+                Komentar terhubung ke <strong>Firebase Firestore</strong> dan dapat dilihat oleh pengunjung lintas perangkat.
+              </p>
+            </form>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h3 class="wall-heading mb-0">Catatan Pengunjung</h3>
+              <span class="note-counter-pill" id="guestbookCount">0 catatan</span>
+            </div>
+
+            <div class="guestbook-wall" id="guestbookWall" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 7. FOOTER — CONTACT ME ============ -->
+  <footer class="atelier-footer" id="contact">
+    <div class="footer-glow-orb" aria-hidden="true"></div>
+    <div class="container position-relative">
+      <div class="row gy-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="footer-brand">
+            <span class="brand-dot"></span>
+            <span>HafirahNR</span>
+          </div>
+          <p class="footer-tagline mt-2">
+            Terima kasih telah mengunjungi Web Portofolio Hafirah NR — ruang eksplorasi teknologi, data, UI/UX, dan kreativitas digital.
+          </p>
+        </div>
+
+        <div class="col-lg-6 d-flex flex-column align-items-lg-end gap-3">
+          <span class="contact-me-label">Contact Me</span>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/hafirah_04/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram Hafirah">
+              <i class="bi bi-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a href="https://www.linkedin.com/in/hafirah-nur-ramadhani-894303289/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn Hafirah">
+              <i class="bi bi-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/hafirah" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Hafirah">
+              <i class="bi bi-github"></i>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-divider my-4">
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 footer-bottom">
+        <p class="mb-0">&copy; <span id="currentYear"></span> Web Portofolio Hafirah.</p>
+        <p class="mb-0">Hafirah — Information Systems Student</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL DIALOG UNTUK FOLDER PROYEK ============ -->
+  <dialog id="folderModal" class="atelier-dialog" aria-labelledby="folderModalTitle">
+    <div class="dialog-header">
+      <div class="d-flex align-items-center gap-2">
+        <button type="button" id="folderPreviewBackBtn" class="icon-circle-btn" hidden aria-label="Kembali ke isi folder">
+          <i class="bi bi-arrow-left"></i>
+        </button>
+        <div>
+          <span class="dialog-eyebrow">Folder Workspace</span>
+          <h3 id="folderModalTitle" class="dialog-title mb-0">Nama Folder</h3>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap align-items-center gap-2">
+        <button type="button" id="toggleAddProjectFormBtn" class="btn-atelier btn-atelier-primary btn-sm-atelier">
+          <i class="bi bi-plus-lg"></i>
+          <span>Project Baru</span>
+        </button>
+        <label class="btn-atelier btn-atelier-secondary btn-sm-atelier mb-0" style="cursor:pointer;">
+          <i class="bi bi-file-earmark-arrow-up"></i>
+          <span>Upload File</span>
+          <input type="file" id="folderFileInput" accept="image/*,application/pdf,.pdf,.txt,.md,.zip,.doc,.docx" multiple hidden>
+        </label>
+        <label class="btn-atelier btn-atelier-secondary btn-sm-atelier mb-0" style="cursor:pointer;">
+          <i class="bi bi-folder-plus"></i>
+          <span>Upload Folder</span>
+          <input type="file" id="folderDirInput" webkitdirectory directory multiple hidden>
+        </label>
+        <button type="button" id="closeFolderModalBtn" class="icon-circle-btn" aria-label="Tutup folder">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="addProjectInFolderBox" class="folder-add-form" hidden>
+      <h4 class="add-form-title">Tambah Project Baru ke Folder Ini</h4>
+      <form id="folderNewProjectForm" class="row g-2">
+        <div class="col-md-4">
+          <input type="text" id="newProjTitle" class="atelier-input" placeholder="Judul Project" required>
+        </div>
+        <div class="col-md-4">
+          <input type="text" id="newProjTech" class="atelier-input" placeholder="Teknologi / Tools">
+        </div>
+        <div class="col-md-4">
+          <input type="url" id="newProjLink" class="atelier-input" placeholder="Link GitHub / Figma / Canva (opsional)">
+        </div>
+        <div class="col-12">
+          <input type="text" id="newProjDesc" class="atelier-input" placeholder="Deskripsi singkat project..." required>
+        </div>
+        <div class="col-12 d-flex justify-content-end gap-2 mt-2">
+          <button type="button" id="cancelAddProjectBtn" class="btn-atelier btn-atelier-secondary btn-sm-atelier">Batal</button>
+          <button type="submit" class="btn-atelier btn-atelier-primary btn-sm-atelier">Simpan ke Folder</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="dialog-body">
+      <div id="folderItemsGrid" class="folder-items-grid"></div>
+      <div id="folderFilePreview" class="folder-file-preview" hidden></div>
+    </div>
+  </dialog>
+
+  <button id="backToTopBtn" class="back-to-top-btn" aria-label="Kembali ke atas">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
