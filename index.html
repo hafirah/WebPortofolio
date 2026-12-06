@@ -656,7 +656,7 @@
           sendEmailBtn.disabled = true;
           emailStatus.textContent = 'Membuka aplikasi email...';
 
-          const mailtoBody = `Halo Hafirah,%0D%0A%0D%0ANama Pengirim: ${encodeURIComponent(name)}%0D%0AEmail Pengirim: ${encodeURIComponent(senderEmail)}%0D%0A%0D%0APesan:%0D%0A${encodeURIComponent(message)}`;
+          const mailtoBody = `Halo Hafirah, Pesan:%0D%0A${encodeURIComponent(message)}`;
           
           window.location.href = `mailto:${targetEmail}?subject=${encodeURIComponent(subject)}&body=${mailtoBody}`;
 
